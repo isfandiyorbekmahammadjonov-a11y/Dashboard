@@ -1,0 +1,107 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* layout */
+.sidebar {
+  width: 306px;
+  height: 100vh;
+  padding: 30px 20px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #eee;
+}
+
+/* logo */
+.logo {
+  margin-bottom: 40px;
+}
+
+/* menu */
+.menu {
+  list-style: none;
+  flex: 1;
+}
+
+.menu-item {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+  border-radius: 10px;
+  color: #7d7d7d;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu-item:hover {
+  background: #f3f3f3;
+}
+
+.active {
+  background: #6c3df4;
+  color: white;
+}
+
+/* upgrade card */
+.upgrade-card {
+  background: linear-gradient(135deg, #e6b8ff, #6c3df4);
+  border-radius: 20px;
+  padding: 25px 15px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.upgrade-card p {
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.upgrade-btn {
+  border: none;
+  background: white;
+  color: #6c3df4;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* profile */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.profile img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-info h4 {
+  font-size: 14px;
+  color: #111;
+}
+
+.profile-info span {
+  font-size: 12px;
+  color: #999;
+}
